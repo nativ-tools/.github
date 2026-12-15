@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Questions and early ideas
+    url: https://github.com/nativ-tools/community/discussions
+    about: Compare workflows and get community feedback.
+  - name: Security guidance
+    url: https://github.com/nativ-tools/community/blob/main/SECURITY.md
+    about: Read this before sharing any sensitive information.

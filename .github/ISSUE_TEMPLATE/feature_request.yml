@@ -1,0 +1,23 @@
+name: Feature request
+description: Propose a specific improvement and explain who it helps.
+title: "[Proposal] "
+body:
+  - type: textarea
+    id: need
+    attributes:
+      label: User problem
+      description: Describe the workflow, current workaround and where it fails.
+    validations:
+      required: true
+  - type: textarea
+    id: outcome
+    attributes:
+      label: Desired outcome
+      description: How could another person verify that the problem is solved?
+    validations:
+      required: true
+  - type: textarea
+    id: tradeoffs
+    attributes:
+      label: Alternatives and trade-offs
+      description: Consider offline use, accessibility, privacy and maintenance costs.

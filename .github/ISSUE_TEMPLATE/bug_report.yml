@@ -1,0 +1,33 @@
+name: Bug report
+description: Report a reproducible problem or an error in the documentation.
+title: "[Bug] "
+body:
+  - type: markdown
+    attributes:
+      value: "Use synthetic data. For sensitive reports, follow the [security guide](https://github.com/nativ-tools/community/blob/main/SECURITY.md)."
+  - type: input
+    id: context
+    attributes:
+      label: Affected page or version
+      description: Include a public URL or revision and the Windows build if relevant.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      description: Start from a known state and remove private information.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected result
+    validations:
+      required: true
+  - type: textarea
+    id: observed
+    attributes:
+      label: Actual result
+    validations:
+      required: true
